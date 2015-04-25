@@ -1,4 +1,5 @@
 # Autobazar
+Project for PB138 course
 
 ## Contributors
 + Michal Hajas
