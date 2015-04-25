@@ -17,5 +17,5 @@ Data o vozidlech budou ukládaná do XML databáze.
 
 Data se do katalogu dostanou jedním z následujících způsobů
 
-+Webový formulář pro přidání vozidla se všemi jeho údaji
-+Statickým importem z existujícího Webového katalogu nějakého autobazaru
++ Webový formulář pro přidání vozidla se všemi jeho údaji
++ Statickým importem z existujícího Webového katalogu nějakého autobazaru
