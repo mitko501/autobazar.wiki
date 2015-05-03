@@ -9,7 +9,7 @@ Write down your name, if you want to work on something
 * **Car manager implementation** (almost done)
  * @mitko501
 * **XML Schema** for every output from DB + implement it into car manager (not started yet)
- * ???
+ * @TomyAngelo
 * **Web page** (tomcat is runnig)
  * @kukom6
  * @mitko501
