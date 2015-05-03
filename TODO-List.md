@@ -13,7 +13,7 @@ Write down your name, if you want to work on something
 * **Web page** (tomcat is runnig)
  * @kukom6
  * @mitko501
-* **XSLT transformation** for car agreement** (???)
+* **XSLT transformation** for car agreement (???)
  * @CalimeCZ (XSLT transformation)
  * @mitko501 (Java implementation)
 * **Static import** look for web with API for cars (optional)
