@@ -1,0 +1,1 @@
+Návrh projektu pomocou diagramov:
