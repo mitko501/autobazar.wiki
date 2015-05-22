@@ -1,21 +1,31 @@
-# Autobazar
-Project for PB138 course
+Vitajte na wiki stránkach školského projektu z predmetu **PB138:**
 
-## Contributors
-+ Michal Hajas
-+ Matej Králik
-+ Mário Majerník
+### Informačný systém pre katalóg autobazaru
 
-## Zadanie
-Cílem projektu je implementovat informační systém pro katalog autobazaru.
+Aplikácia slúži ako webový katalóg autobazaru s možnosťou kúpiť auto.
 
-V katalogu bude možné vozidla vyhledávat pomocí několika kritérií: cena, najeté kilometry, barva, značka. Vyhledávání bude implementováno pomocí XQuery.
+## Vývojári:
 
-V rámci systému bude možné vygenerovat HTML smlouvu pro koupi vozidla. HTML smlouva bude generována pomocí XSLT transformace.
+* Michal Hajas
 
-Data o vozidlech budou ukládaná do XML databáze.
+`(popis práce)`
 
-Data se do katalogu dostanou jedním z následujících způsobů
+* Matej Králik 
 
-+ Webový formulář pro přidání vozidla se všemi jeho údaji
-+ Statickým importem z existujícího Webového katalogu nějakého autobazaru
+`(popis práce)`
+
+* Mário Majernik
+
+`(popis práce)`
+
+* Klára Czyžová
+
+`(popis práce)`
+
+### Vedúci projektu:
+* RNDr. Filip Nguyen
+
+### Prednašajúci predmetu PB138:
+* doc. RNDr. Tomáš Pitner, Ph.D. 
+* Mgr. Luděk Bártek, Ph.D. 
+* RNDr. Adam Rambousek
